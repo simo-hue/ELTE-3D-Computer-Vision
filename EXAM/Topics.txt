@@ -1,4 +1,4 @@
-Here are all the starting topics for the exam: 
+Here are all the starting topics for the exam: ( Forture, literally for sure, will be extracted one of these and will be the starting point of the exam. )
 - Basic estimation theory: solution for homogeneous and inhomogeneous linear system of equations.
 - Robust fitting methods: the RANSAC method.
 - Multi-model fitting: sequential RANSAC, MultiRANSAC
@@ -17,4 +17,4 @@ Here are all the starting topics for the exam:
 - Numerical multi-view reconstruction: bundle adjustment.
 
 
-Will be extracted randomly one of these questions and then will start the discussion between the student and the lecturer
+Will be extracted randomly one of these questions and then We will have 10 to 15 minutes to write what we know about the topic on the sheet of paper, and if the answer is already enough complete, then we can just submit it and that's it. Otherwise interaction with the lecturer about the topic.
