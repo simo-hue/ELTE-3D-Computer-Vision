@@ -1,20 +1,22 @@
 Here are all the starting topics for the exam: ( Forture, literally for sure, will be extracted one of these and will be the starting point of the exam. )
-- Basic estimation theory: solution for homogeneous and inhomogeneous linear system of equations.
-- Robust fitting methods: the RANSAC method.
-- Multi-model fitting: sequential RANSAC, MultiRANSAC
-- Camera models: perspective camera, orthogonal projection, weak-perspective camera.
-- Calibration of perspective camera using a spatial calibration object: Estimation and decomposition of projection matrix.
-- Chessboard-based calibration of perspective cameras. Radial and tangential distortion.
-- Plane-plane homography. Panoramic images by homographies.
-- Estimation of homography. Data normalization.
-- Basics of epipolar geometry. Essential and fundamental matrices. Rectification.
-- Estimation of essential and fundamental matrices. Data normalization. Decomposition of essential matrix.
-- Triangulation for both standard and general stereo vision.
+* Basic estimation theory: solution for homogeneous and inhomogeneous linear system of equations.
+* Robust fitting methods: the RANSAC method.
+* Multi-model fitting: sequential RANSAC, MultiRANSAC
+* Camera models: perspective camera, orthogonal projection, weak-perspective camera.
+* Calibration of perspective camera using a spatial calibration object: Estimation and decomposition of projection matrix.
+* Estimation of essential and fundamental matrices. Data normalization. Decomposition of essential matrix.
+* Triangulation for both standard and general stereo vision.
+
+
 - Stereo vision for planar motion.
 - Tomasi-Kanade factorization: multi-view reconstruction by orthogonal and weak-perspective camera models.
 - Reconstruction by merging stereo reconstructions. Registration of two point sets by a similarity transformation.
 - Numerical optimization
 - Numerical multi-view reconstruction: bundle adjustment.
 
+- Basics of epipolar geometry. Essential and fundamental matrices. Rectification.
+- Estimation of homography. Data normalization.
+- Chessboard-based calibration of perspective cameras. Radial and tangential distortion.
+- Plane-plane homography. Panoramic images by homographies.
 
 Will be extracted randomly one of these questions and then We will have 10 to 15 minutes to write what we know about the topic on the sheet of paper, and if the answer is already enough complete, then we can just submit it and that's it. Otherwise interaction with the lecturer about the topic.
